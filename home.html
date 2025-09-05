@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>ProyectoEFSRT</title>
+    <meta name="description" content="Este es una pagina de una Empresa que comercializa productos y ofrece servicios">
+    <meta name="keywords" content="computadoras, celulares, tabletas">
+    <meta name="autor" content="Contreras Escobar Jesus, Cano Vega Alan">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="imglogo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="menu">
+            <div class="hamburguesa" id="btnHamburguesa">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <div class="contenedor_logo_titulo">
+                <img src="Nuevo Mundo Net.png" alt="" class="logo_principal">
+            </div>
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="#inicio" data-color="#FF6347">INICIO</a></li>
+                    <li><a href="#nosotros" data-color="#32CD32">NOSOTROS</a></li>
+                    <li><a href="#servicios" data-color="#FFD700">SERVICIOS</a></li>
+                    <li><a href="#contactanos" data-color="#1E90FF">CONTACTANOS</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
+
+    <section id="inicio">
+        <div class="contenido_inicio">
+            <div class="carruseles" id="slider">
+                <section class="slider-section"><img src="FONDOS/fondo 10-1.jpg"></section>
+                <section class="slider-section"><img src="FONDOS/fondo 12-1.jpg"></section>
+                <section class="slider-section"><img src="FONDOS/SLIDER 09.jpeg"></section>
+                <section class="slider-section"><img src="FONDOS/SLIDER010.jpeg"></section>
+                <section class="slider-section"><img src="FONDOS/fondo 10-1.jpg"></section>
+                <section class="slider-section"><img src="FONDOS/fondo 12-1.jpg"></section>
+                <section class="slider-section"><img src="FONDOS/SLIDER 09.jpeg"></section>
+                <section class="slider-section"><img src="FONDOS/SLIDER010.jpeg"></section>
+                <section class="slider-section"><img src="FONDOS/fondo 10-1.jpg"></section>
+                <section class="slider-section"><img src="FONDOS/fondo 12-1.jpg"></section>
+            </div>
+        </div>
+        <div class="inicio_texto">
+            <h1>NUEVO MUNDO NET</h1>
+            <p>Somos una empresa que brinda productos de primera calidad</p>
+            <br>
+            <center>
+                <a class="boton_visitar" href="#servicios">VISITAR</a>
+            </center>
+        </div>
+    </section>
+
+    <section id="nosotros">
+        <div>
+            <h2 class="pagina_titulo" style="color: white;">SOBRE NOSOTROS</h2>
+            <br>
+            <div class="contenido_nosotros">
+                <div class="nosotros_texto">
+                    <h3>Nuevo Mundo Net</h3>
+                    <p>Somos una empresa que está enfocada en ofrecer calidad y variedad a sus clientes. Nuestro
+                        objetivo general es satisfacer las necesidades del mercado con un catálogo amplio y accesible,
+                        garantizando productos innovadores y duraderos.
+                    </p>
+                </div>
+                <div class="empresa_img">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <div class="galeria_">
+            <div class="item">
+                <img src="Imagenes/icon_juguetes.png" alt="" style="height: 80px; width:auto;">
+                <h1>JUGUETERIA</h1>
+                <a href="html_juguetes.html">IR</a>
+            </div>
+            <div class="item">
+                <br>
+                <img src="icon_libreria.svg" alt="">
+                <h1>ARTICULOS DE LIBRERIA</h1>
+                <a href="html_libreria.html">IR</a>
+            </div>
+            <div class="item">
+                <img src="Imagenes/icon_plastic01.png" alt="" style="height: 90px; width:auto;">
+                <h1>PRODUCTOS DE LIMPIEZA</h1>
+                <a href="html_productosdelimpieza.html">IR</a>
+            </div>
+
+            <div class="item">
+                <img src="icon_computadora.svg" alt="">
+                <h1>ARTICULOS DE COMPUTADORA Y CELULARES</h1>
+                <a href="html_computdoras.html">IR</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contactanos">
+        <div class="seccion_cont">
+            <!-- formulario -->
+            <div class="formulario">
+                <form action="https://formsubmit.co/nuevomundonet1@gmail.com" method="POST">
+                    <h2>Contáctanos</h2>
+
+                    <div class="campo">
+                        <input type="text" name="name" placeholder="Ingresa tu nombre completo" required>
+                    </div>
+
+                    <div class="campo">
+                        <input type="email" name="email" placeholder="Ingresa tu correo electrónico" required>
+                    </div>
+
+                    <div class="campo">
+                        <textarea name="message" placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
+                    </div>
+
+                    <!-- Opciones ocultas -->
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <button type="submit">Enviar Mensaje</button>
+                </form>
+            </div>
+
+
+
+
+            <div class="pie">
+                <!-- primera columna -->
+                <div class="columna">
+                    <h3><i class="fas fa-map-marker-alt"></i> Ubicación</h3>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3934.7412287781312!2d-77.5278711!3d-9.5311968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91a90d1aac24589d%3A0x4c53a23953159221!2sJr.%20Sim%C3%B3n%20Bol%C3%ADvar%20791%2C%20Huaraz%2002001!5e0!3m2!1ses-419!2spe!4v1755751651864!5m2!1ses-419!2spe"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <!--segunda columna -->
+                <div class="columna">
+                    <h3><i class="fas fa-phone-alt"></i> Contacto Directo</h3>
+                    <p><i class="fas fa-envelope"></i> NUEVOMUNDONET@gmail.com</p>
+                    <p><i class="fas fa-mobile-alt"></i> +51 954 106 778</p>
+                    <h3><i class="fas fa-clock"></i> Horarios</h3>
+                    <div>
+                        <p>Lunes a Sabado :</p>
+                        <p>08:00 a 20:00 Hrs</p>
+                    </div>
+                </div>
+                <!--tercera columna -->
+                <div class="columna">
+                    <h3><i class="fas fa-share-alt"></i> Redes Sociales</h3>
+                    <br>
+                    <div class="redes">
+                        <a href="https://www.facebook.com/profile.php?id=61579337054046"><i
+                                class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href=""><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <script src="javascript.js"> </script>
+</body>
+
+</html>
